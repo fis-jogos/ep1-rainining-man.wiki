@@ -1,82 +1,13 @@
 
 Change Log
-
-
-To Do
-Criar primeira estrutura do GDD
-Desenvolver o game com física
-Desenvolver arte
-Changed
-26/10 Criação do documento GDD
-27/10 Descrição das Features
-
-
-Notes
-
-Git hub: https://github.com/fis-jogos/ep1-rainining-man
-
-
-
-
-
-
-
 Raining Man
-
 
 Designed By Gustavo Lopes e Tiago Assunção 
 
-Table of Contents
-Change Log
-To Do
-Changed
-Notes
-[Working Game Title]
-Designed By [your name]
-Project Overview
-Executive Summary
-Target Audience
-Features
-Platforms
-Story
-Premise
-World
-Theme
-Characters
-Main hero - Migué
-Gameplay
-Camera
-Controls
-PC
-Mechanics
-Upgrades
-Power Ups
+*Project Overview
 
-Art
-Technical
-Theme
-Style
-Characters
-Animations Needed
-Sound
-Technical
-List of Music needed
-Scenes
-Main Menu
-Gameplay
-Credits
-Developers 
+**Executive Summary
 
-
-
-
-
-
-
-
-Project Overview
-
-Executive Summary
 No Raining man você controla um homem que está em queda livre e tem apenas um guarda chuvas para diminuir a velocidade de queda. Durante o caminho, existem várias rochas nas laterais, que o jogador tem desviar para não morrer. Pra ficar mais fácil, o guarda chuvas vai te deixar mais lento, mas use com parcimônia. 
 Target Audience
 O Raining man é feito para pessoas de qualquer idade por se tratar de um jogo que desafia apenas os reflexos, para todos os gêneros.
