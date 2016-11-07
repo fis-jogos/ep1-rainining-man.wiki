@@ -31,7 +31,7 @@ Debian 8
 
 ### Plot
 
-	Migué é um garoto que gosta de se aventurar caçando desafios pelo planeta, um dia ele foi desafiado a ir no Vale do Infinito e verificar se o mesmo tinha fim, então utilizando de seu guarda chuva especial ele salta no vale e espera que não seja atingido por pedras que se soltam a todo tempo dos lados do Vale, apenas o destino e o jogador saberão o que vai acontecer com Migué.
+Migué é um garoto que gosta de se aventurar caçando desafios pelo planeta, um dia ele foi desafiado a ir no Vale do Infinito e verificar se o mesmo tinha fim, então utilizando de seu guarda chuva especial ele salta no vale e espera que não seja atingido por pedras que se soltam a todo tempo dos lados do Vale, apenas o destino e o jogador saberão o que vai acontecer com Migué.
 
 ### World
 
@@ -44,7 +44,7 @@ Paraquedismo em vales.
 
 * Main hero - Migué
 
-* Migué é um garoto que apesar de sua pequena estatura, é destemido e gosta de desafios envolvendo altura, principalmente fazer paraquedismo com seu guarda chuva especial.
+Migué é um garoto que apesar de sua pequena estatura, é destemido e gosta de desafios envolvendo altura, principalmente fazer paraquedismo com seu guarda chuva especial.
 
 ### Gameplay
 
@@ -81,7 +81,8 @@ Não foram implementados power ups para o jogo.
 ### Art
 
 ### Technical
-    O jogo no momento está sem arte, está buscando-se uma forma de integrar a biblioteca FGAme com bibliotecas que permitem o uso de sprites.
+    
+O jogo no momento está sem arte, está buscando-se uma forma de integrar a biblioteca FGAme com bibliotecas que permitem o uso de sprites.
 
 ### Theme
 
@@ -107,7 +108,7 @@ Figura 1 - Cenário  do Raining Man.
 
 ### Sound
 
-### Technical
+## Technical
 
 ### Music 
 	
@@ -140,9 +141,15 @@ A cena de gameplay consiste no jogo em si, serão apresentados elementos como um
 ### Credits
 
 Developer - Gustavo Lopes
+
 E-mail: gustavo.ldbrito@gmail.com
+
 Github: https://github.com/lopes05
 
+---
+
 Developer- Tiago Assunção
+
 E-mail: thiagoribeironiquel@hotmail.com
+
 Github: https://github.com/TiagoAssuncao
