@@ -106,6 +106,8 @@ Todos arquivos que envolvem arte do jogo seguem o formato “.png”.
 
 A image abaixo representa o cenário do jogo:
 
+![Raining Main img](https://github.com/TiagoAssuncao/raining-man/blob/pygame_new/images/jogo_new.png?raw=true)
+
 Figura 1 - Cenário  do Raining Man.
 
 ## Sound
