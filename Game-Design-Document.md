@@ -4,9 +4,9 @@ Raining Man
 
 Designed By Gustavo Lopes e Tiago Assunção 
 
-### Project Overview
+## Project Overview
 
-## Executive Summary
+### Executive Summary
 
 No Raining man você controla um homem que está em queda livre e tem apenas um guarda chuvas para diminuir a velocidade de queda. Durante o caminho, existem várias rochas nas laterais, que o jogador tem desviar para não morrer. Pra ficar mais fácil, o guarda chuvas vai te deixar mais lento, mas use com parcimônia. 
 
@@ -22,12 +22,14 @@ Guarda Chuvas - o jogador consegue utilizar o guarda chuvas para frear a queda
 
 ### Platforms
 
-Linux
-Ubuntu  16.04
-Debian 8
+* Linux
+
+* Ubuntu  16.04
+
+* Debian 8
 
 
-### Story
+## Story
 
 ### Plot
 
@@ -78,11 +80,11 @@ O jogo não possui upgrades.
 
 Não foram implementados power ups para o jogo.
 
-### Art
+## Art
 
 ### Technical
-    
-O jogo no momento está sem arte, está buscando-se uma forma de integrar a biblioteca FGAme com bibliotecas que permitem o uso de sprites.
+
+Todos arquivos que envolvem arte do jogo seguem o formato “.png”.    
 
 ### Theme
 
@@ -106,11 +108,11 @@ A image abaixo representa o cenário do jogo:
 
 Figura 1 - Cenário  do Raining Man.
 
-### Sound
+## Sound
 
-## Technical
+### Technical
 
-### Music 
+#### Music 
 	
 As músicas utilizadas seguem o formato .mp3, por enquanto o jogo consiste de duas músicas:
 
@@ -118,17 +120,17 @@ As músicas utilizadas seguem o formato .mp3, por enquanto o jogo consiste de du
 * battle-theme.mp3: Essa música toca quando o jogador é atingido por uma pedra e o jogo é encerrado.
 
 
-### List of Music needed
+#### List of Music needed
 * Música para menu (encontrar, quando o menu for desenvolvido)
 * Música de fundo do jogo
 * Música de encerramento do jogo atual
 
-### List of SFX needed
+#### List of SFX needed
 
 * Som ao ser atingido por uma pedra (encontrar o som quando desenvolver os gráficos)
 * Som de frenagem (encontrar o som quando desenvolver os gráficos
 
-### Scenes
+## Scenes
 
 ### Main Menu
 	
